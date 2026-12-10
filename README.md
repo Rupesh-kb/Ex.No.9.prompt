@@ -1,7 +1,6 @@
 # Ex. No. 9 – Exploration of Prompting Techniques for Video Generation
 
-**Date:** 10/12/2026  
-**Register No.:** YOUR REGISTER NUMBER
+**Register No.:** 212224060223
 
 ## Aim
 
