@@ -45,13 +45,19 @@ A cinematic wide-angle shot of a large colourful hot air balloon slowly floating
 
 
 
-_Add your generated simple-prompt video here._
+https://github.com/user-attachments/assets/844de469-c3ea-4f5e-8c15-c1a037f193d7
+
+
 
 ### Detailed Prompt Output
 
 **Video:** `ex9_detailed_video.mp4`
 
-_Add your generated detailed-prompt video here._
+
+
+https://github.com/user-attachments/assets/a2921a60-76db-4261-bf72-3142de076be2
+
+
 
 ## Comparison Report
 
