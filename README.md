@@ -1,121 +1,82 @@
+# Ex. No. 9 – Exploration of Prompting Techniques for Video Generation
 
-# Ex.No.9
+**Date:** 10/12/2026  
+**Register No.:** YOUR REGISTER NUMBER
 
-# Exploration of Prompting Techniques for Video Generation
+## Aim
 
+To explore different prompting techniques used in AI video generation and understand how simple and detailed prompts influence the quality, composition, motion, and visual consistency of generated videos.
 
-## Reg. No.: 212224060223
+## Tools Used
 
-# Aim:
+- MiniMax Hailuo AI – Video Generation
+- GitHub – Documentation
 
-To demonstrate the ability of text-to-video generation tools to reproduce an existing video by crafting precise prompts. The goal is to identify key elements within the video and use these details to generate a video as close as possible to the original.
+## Example Selected
 
----
+A colourful hot air balloon floating above a lavender field during sunrise.
 
-# Selected Scenario: Futuristic City at Night
+## Procedure
 
-## Procedure:
+1. Selected a hot air balloon scene as the reference concept.
+2. Created a basic prompt describing the subject and environment.
+3. Generated a video using the simple prompt.
+4. Refined the prompt by adding colours, lighting, background details, textures, and camera movement.
+5. Generated another video using the detailed prompt.
+6. Compared both videos based on visual quality, composition, motion, and consistency.
 
-### 1. Analyze the Generated Video:
+## Prompts Used
 
-The video contains:
+### 1. Simple Prompt
 
-* Tall futuristic skyscrapers
-* Neon blue and pink lights
-* Flying vehicles moving between buildings
-* Wet roads reflecting city lights
-* Rainy cyberpunk atmosphere
-* Cinematic camera movement
-* Dark nighttime environment with glowing advertisements
+```text
+A colourful hot air balloon floating above a beautiful lavender field during sunrise.
+```
 
----
+### 2. Detailed Prompt
 
-## 2. Create the Basic Prompt:
+```text
+A cinematic wide-angle shot of a large colourful hot air balloon slowly floating above an endless lavender field during golden sunrise. The balloon has vibrant red, yellow, orange and blue panels. Thousands of purple lavender flowers cover the foreground, gently swaying in the morning breeze. Soft golden sunlight spreads across the landscape, creating long shadows. A thin layer of morning mist surrounds distant green mountains. The camera slowly moves forward through the lavender field while following the balloon as it rises gently into the sky. The clouds move subtly, maintaining a peaceful and dreamy atmosphere. Highly detailed textures, realistic lighting, smooth natural motion, consistent balloon shape, cinematic photography, no scene cuts, no text, no watermark.
+```
 
-“A futuristic city with neon lights at night.”
+## Generated Videos
 
----
-
-## 3. Refine the Prompt with More Detail:
-
-“A cyberpunk futuristic city at night with glowing neon signs, flying cars, rain-soaked streets reflecting colorful lights, tall skyscrapers, and cinematic lighting.”
-
----
-
-## 4. Identify Style and Artistic Influences:
-
-“A realistic cyberpunk-style futuristic city inspired by sci-fi movies, featuring neon lighting, cinematic visuals, atmospheric rain, and detailed urban environments.”
-
----
-
-## 5. Adjust and Fine-tune:
-
-“A highly detailed cyberpunk futuristic city at night with massive illuminated skyscrapers, holographic advertisements, neon blue and pink lighting, flying vehicles moving through the skyline, rain-covered streets reflecting colorful lights, cinematic camera motion, realistic textures, atmospheric fog, dramatic shadows, ultra-HD quality, realistic sci-fi movie style.”
-
----
-
-## 6. Generate the Video:
-
-The refined prompt was used in AI video generation tools such as:
-
-* DALL·E
-* Stable Diffusion
-* MidJourney
-
----
-
-## 7. Compare the Generated Video with the Original:
-
-The generated video successfully recreated the futuristic cyberpunk atmosphere of the original video. The neon lighting, reflections on wet roads, and skyscraper designs closely matched the reference. Flying vehicle movements and cinematic camera effects enhanced realism. Minor differences were observed in advertisement details and crowd density. Additional prompt refinements improved lighting consistency and environmental depth.
-
----
-
-# Prompts Used
-
-## Basic Prompt:
-
-“A futuristic city with neon lights at night.”
-
-## Refined Prompt:
-
-“A cyberpunk futuristic city at night with glowing neon signs, flying cars, rain-soaked streets reflecting colorful lights, tall skyscrapers, and cinematic lighting.”
-
-## Final Detailed Prompt:
-
-“A highly detailed cyberpunk futuristic city at night with massive illuminated skyscrapers, holographic advertisements, neon blue and pink lighting, flying vehicles moving through the skyline, rain-covered streets reflecting colorful lights, cinematic camera motion, realistic textures, atmospheric fog, dramatic shadows, ultra-HD quality, realistic sci-fi movie style.”
-
----
-
-# Deliverables
-
-## 1. Basic Prompt
+### Simple Prompt Output
 
 
 
-https://github.com/user-attachments/assets/3773594c-18df-4560-b41a-d006c31c06aa
+_Add your generated simple-prompt video here._
 
+### Detailed Prompt Output
 
+**Video:** `ex9_detailed_video.mp4`
 
-## 2. Refined Prompt
+_Add your generated detailed-prompt video here._
 
-https://github.com/user-attachments/assets/d1aeeb90-6952-4629-8b9b-d0310a6ad24c
+## Comparison Report
 
-## 3. Final Detailed Prompt
+| Feature | Simple Prompt | Detailed Prompt |
+|---|---|---|
+| Subject | Hot air balloon | Colourful hot air balloon |
+| Background | Lavender field | Lavender field and mountains |
+| Colours | General sunrise colours | Purple, golden, red and orange |
+| Lighting | Basic sunrise lighting | Detailed golden-hour lighting |
+| Motion | Basic balloon movement | Balloon and environmental movement |
+| Camera | General camera angle | Cinematic forward movement |
+| Visual Consistency | Less controlled | More specific scene instructions |
 
+## Observations
 
+The simple prompt generated a basic hot air balloon scene with limited visual instructions. The AI independently selected the background, colours, and camera perspective.
 
+The detailed prompt provided better control over the scene by specifying the balloon's appearance, lavender field, lighting, background, environmental movement, and camera direction.
 
-https://github.com/user-attachments/assets/b9f9ba50-188c-465b-89ab-0c51938173ad
+The detailed prompt helped establish a more specific visual style. However, certain instructions, such as camera movement and object consistency, may not always be followed exactly by the AI model.
 
+## Result
 
+Two videos were generated using simple and detailed prompts. The comparison demonstrated how adding specific visual descriptions, environmental details, and motion instructions can improve control over AI-generated video outputs.
 
+## Conclusion
 
-## 4. Comparison Report
-
-Analysis of similarities and differences between the original and generated videos.
-
----
-
-# Conclusion:
-
-This experiment demonstrated that carefully designed prompts significantly improve the quality and realism of AI-generated videos. By refining prompts with detailed descriptions of lighting, movement, textures, atmosphere, and artistic style, text-to-video generation models can closely reproduce complex visual scenes. The experiment highlights the importance of prompt engineering and iterative refinement in achieving high-quality video outputs using AI tools.
+The experiment demonstrated that prompt structure plays an important role in AI video generation. Simple prompts produce general results, whereas detailed prompts provide greater control over visual appearance, composition, lighting, and motion. Iterative prompt refinement helps achieve more consistent and desired video outputs.
